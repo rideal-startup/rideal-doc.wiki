@@ -1,1 +1,0 @@
-Sprint plannings goes here
