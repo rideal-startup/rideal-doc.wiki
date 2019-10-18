@@ -17,7 +17,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Mockup design | Whole team | 10/21/2019 |
-| I | [Protopie](https://www.protopie.io/) is a good tool to create beautiful mockups | 10/21/2019 |
+| I | [Protopie](https://www.protopie.io/) is a good tool to create beautiful mockups | Whole team | 10/21/2019 |
 | D | Use Protopie to develop a pretty application Mockup | Whole team | 10/21/2019 |
 
 T: Task
