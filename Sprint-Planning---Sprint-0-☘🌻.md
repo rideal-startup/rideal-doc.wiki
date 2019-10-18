@@ -13,8 +13,7 @@ Apart from documenting *Rideal* requirements, we are going to perform an exhaust
 
 Finally, we will define a first User Interface (UI) approach by developing a high fidelity prototype that will be capable of running in an Android device.
 
-*Here you need to include a picture of the Spring Planning in the model Kanban*
-
+![](https://raw.githubusercontent.com/rideal-startup/rideal-doc/master/sprint-backlogs/sprint-0-backlog.png)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
