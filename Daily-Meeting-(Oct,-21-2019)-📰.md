@@ -9,7 +9,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| To many classes | Create Data Model | Cervera, Ricard & Ortiz, Marcel & Onrubia, Jordi |
+| To many classes | Create Data Model | Cervera, Ricard & Ortiz, Marcel & Onrubia, Jordi | The data model is so large to develop all the involved functionalities |
 
 ## Actions
 
