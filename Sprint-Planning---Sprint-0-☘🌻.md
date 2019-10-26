@@ -13,7 +13,17 @@ Apart from documenting *Rideal* requirements, we are going to perform an exhaust
 
 Finally, we will define a first User Interface (UI) approach by developing a high fidelity prototype that will be capable of running in an Android device.
 
+> To see user stories time estimation read the user stories document.
+
+### Documentation backlog
+
 ![](https://raw.githubusercontent.com/rideal-startup/rideal-doc/master/sprint-backlogs/sprint-0-backlog.png)
+
+### Development backlog
+
+> All tasks depends on the high fidelity android prototype development
+
+![](https://raw.githubusercontent.com/rideal-startup/rideal-doc/master/sprint-backlogs/development-sprint-0-backlog.jpg)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
