@@ -17,9 +17,9 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Mongo Deployment in Google Cloud | Orellana, Guillem | 04/11/2019 |
-| D | Research technologies for real time sharing data | Ortiz, Marcel | 05/11/2019 |
-| D | Research for libraries and ways to present information properly | Cervera, Ricard | 05/11/2019 |
+| T | Mongo Deployment in Google Cloud | Orellana, Guillem | 05/11/2019 |
+| D | Research technologies for real time sharing data | Ortiz, Marcel | 06/11/2019 |
+| D | Research for libraries and ways to present information properly | Cervera, Ricard | 06/11/2019 |
 
 T: Task
 D: Decision
