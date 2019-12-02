@@ -20,14 +20,15 @@
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Distribute workLoad  | Take more time deciding the work for each team member  |   
+| Force ourself to make more daily meetings |  Make 3 daily meeting each week  |  
+| improve availability  | Improve the economic document |
 
 ## Next Sprint Team Organization
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Cervera, Ricard  | Scrum Master |
+| Onrubia, Jordi  |  Full-Stack Developer  |
+| Orellana, Guillem |  Full-Stack Developer |  
+| Ortiz, Marcel  | Full-Stack Developer  |
