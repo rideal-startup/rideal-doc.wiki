@@ -16,9 +16,10 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | RTFM | Onrubia Jordi | 04/12/2019|
-| D | Parse the information recieved with "encodeFull" | Cervera, Ricard & Orellana Guillem | 04/12/2019|
-| D | Subtitute date object for calendar objects | Ortiz, Marcel | 04/12/2019|
+| T | | Onrubia Jordi | 04/12/2019|
+| T | Stop filter autocomplete |  Orellana Guillem | 04/12/2019|
+| T | Line view from stops map |  Cervera Ricard | 04/12/2019|
+| T | | Ortiz, Marcel | 04/12/2019|
 
 T: Task
 D: Decision
