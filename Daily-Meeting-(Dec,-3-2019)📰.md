@@ -16,7 +16,7 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | RTFM | Onrubia Jordi| 03/12/2019|
+| T | RTFM | Onrubia Jordi | 03/12/2019|
 | D | Parse the information recieved with "encodeFull" | Cervera, Ricard & Orellana Guillem | 03/12/2019|
 | D | Subtitute date object for calendar objects | Ortiz, Marcel | 03/12/2019|
 
