@@ -15,10 +15,10 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Look for another way of implementing a Drag and Drop | Cervera, Ricard and Onrubia, Jordi| 11/11/2019|
-| D | Research if there is a way to do it | Orellana Guillem | 11/11/2019|
-| T | Migrate to Java11 | Ortiz, Marcel | 11/11/2019 |
-| D | Reduce the amount of roles to one and start a deep research about SpringSecurity configuration using the Spring docs | Ortiz, Marcel & Orellana Guillem | 11/11/2019 |
+| T | Show stops markers on main mobile app map(TASK1*) | Cervera, Ricard | 11/11/2019|
+| T | Create services for (TASK1*) | Orellana Guillem | 11/11/2019|
+| T | Create new endpoints for stops and lines | Ortiz, Marcel | 11/11/2019 |
+| T | Create users login | Onrubia, Jordi| 11/11/2019 |
 
 T: Task
 D: Decision
