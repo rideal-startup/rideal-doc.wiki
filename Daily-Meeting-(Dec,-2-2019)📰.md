@@ -9,8 +9,8 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| Java use date deprecated | Back-end | Cervera, Ricard and Onrubia, Jordi |  -  |
-| Services data wrong format | Mobile app| Cervera, Ricard & Orellana, Guillem | When we use the backend endpoints the data return don't have the apropiate format |
+| Java use date deprecated | Back-end | Ortiz, Marcel |  -  |
+| Services data wrong format | Mobile app| Cervera, Ricard and Orellana, Guillem  | When we use the backend endpoints the data return don't have the apropiate format |
 | Unkown proper form validation | Back-end | Onrubia, Jordi | We need to research more about form validation|
 
 | Type  | Description  | Owner | Deadline |
