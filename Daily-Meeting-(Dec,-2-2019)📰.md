@@ -15,10 +15,10 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Show stops markers on main mobile app map(TASK1*) | Cervera, Ricard | 11/11/2019|
-| T | Create services for (TASK1*) | Orellana Guillem | 11/11/2019|
-| T | Create new endpoints for stops and lines | Ortiz, Marcel | 11/11/2019 |
-| T | Create users login | Onrubia, Jordi| 11/11/2019 |
+| T | Show stops markers on main mobile app map(TASK1*) | Cervera, Ricard | 02/12/2019|
+| T | Create services for (TASK1*) | Orellana Guillem | 02/12/2019|
+| T | Create new endpoints for stops and lines | Ortiz, Marcel | 02/12/2019 |
+| T | Create users login | Onrubia, Jordi| 02/12/2019 |
 
 T: Task
 D: Decision
