@@ -11,7 +11,7 @@
 |---|---|---|---|
 | Java use deprecated date object | Back-end | Ortiz, Marcel |  -  |
 | Services data wrong format | Mobile app| Cervera, Ricard and Orellana, Guillem  | When we use the backend endpoints the data return don't have the apropiate format |
-| Unkown proper form validation | Back-end | Onrubia, Jordi | We need to research more about form validation|
+| Unkown proper form validation | Mobile | Onrubia, Jordi | We need to research more about form validation|
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
