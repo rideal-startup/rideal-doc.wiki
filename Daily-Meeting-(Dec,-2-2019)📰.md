@@ -9,7 +9,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| Java use date deprecated | Back-end | Ortiz, Marcel |  -  |
+| Java use deprecated date object | Back-end | Ortiz, Marcel |  -  |
 | Services data wrong format | Mobile app| Cervera, Ricard and Orellana, Guillem  | When we use the backend endpoints the data return don't have the apropiate format |
 | Unkown proper form validation | Back-end | Onrubia, Jordi | We need to research more about form validation|
 
