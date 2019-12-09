@@ -12,6 +12,7 @@
 | Login problem | Mobile app | Onrubia, Jordi | We need to sincronice work with Marcel(Login Back-end) 
 | Library problemes | Back-end | Ortiz, Marcel | We need to reimplement the functionalities done with start2time library |
 | Performance | Mobile App | Cervera, Ricard & Orellana Guillem | We need to find another way to load all the stops information.|
+| Center map| Mobile App | Cervera, Ricard & Orellana Guillem | We need to implement the functionality to center the map into the user position .|
 ## Actions
 
 | Type  | Description  | Owner | Deadline |
