@@ -16,7 +16,7 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Draw new app diagram and rewrite some document sections| Onrubia Jordi | 14/12/2019|
+| T | Draw new app diagram and rewrite some document sections| Onrubia Jordi | 14/12/2019|
 | D | Now friends list are compose by ids | Ortiz, Marcel & Orellana Guillem | 15/12/2019|
 | T | Backend documentation |  Ortiz, Marcel | 16/12/2019|
 | T | Modify map style |  Orellana Guillem | 16/12/2019|
