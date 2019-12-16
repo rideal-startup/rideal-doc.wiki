@@ -9,7 +9,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| Economic viability | Document | Onrubia, Jordi | We can not apply breakeven diagram with sales because vending complexity.
+| Economic viability | Document | Onrubia, Jordi | We can not apply breakeven diagram with sales because  of vending complexity.
 | Back-end| Mobile App | Ortiz, Marcel & Orellana Guillem | Friends list create cyclic entity.|
 | Liderboard view | Mobile App | Cervera, Ricard | Need to find a way to notify child component about changes on dropdown selector|
 ## Actions
