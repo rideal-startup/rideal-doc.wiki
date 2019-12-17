@@ -16,12 +16,12 @@
 
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Cut dynamicly the titles of the feed | Onrubia Jordi | 09/12/2019|
-| D | Create expanded view fro challenges information | Cervera, Ricard & Orellana Guillem | 09/12/2019|
-| T | Documentation(Notifications) | Ortiz, Marcel| 09/12/2019|
-| T | Challenges view mobile app |  Cervera Ricard | 09/12/2019|
-| T | Feed view mobile app |  Onrubia Jordi | 09/12/2019|
-| T | Documentation(AI) |  Onrubia Jordi | 09/12/2019|
+| D | Cut dynamicly the titles of the feed | Onrubia Jordi | 17/12/2019|
+| D | Create expanded view fro challenges information | Cervera, Ricard & Orellana Guillem | 17/12/2019|
+| T | Documentation(Notifications) | Ortiz, Marcel| 17/12/2019|
+| T | Challenges view mobile app |  Cervera Ricard | 17/12/2019|
+| T | Feed view mobile app |  Onrubia Jordi | 17/12/2019|
+| T | Documentation(AI) |  Onrubia Jordi | 17/12/2019|
 
 T: Task
 D: Decision
