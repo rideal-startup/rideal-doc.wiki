@@ -1,4 +1,4 @@
-# Sprint Retrospective Title (Dec, 2 2019)
+# Sprint Retrospective Title (Dec 19, 2019)
 
 | Assistant  | Role  |  
 |---|---|
